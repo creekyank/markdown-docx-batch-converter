@@ -1,0 +1,36 @@
+{
+  "slug": "markdown-docx-batch-converter",
+  "product_name": "Zanpath Word & Markdown Batch Publisher",
+  "product_name_zh": "Zanpath Word 与 Markdown 批量转换发布器",
+  "category": "Documents / Writing",
+  "version": "1.1.0",
+  "exe_name": "ZanpathDocPublisher.exe",
+  "exe_size_bytes": 11300627,
+  "exe_size_mb": 10.78,
+  "exe_sha256": "57A8EEBEE80AC564EA15CBFEAB7EB4A549B506B71A3629F709EAF551AE1DCB80",
+  "r2_download_url": "https://dl.zanpath.com/tools/markdown-docx-batch-converter/ZanpathDocPublisher.exe",
+  "pricing": {
+    "one_time_usd": 19.9,
+    "monthly_usd": 9.9,
+    "trial": "3 full-featured free runs; 4th run unlocks in-app via Zanpath Tools Pro Pass License Key"
+  },
+  "languages": [
+    "en",
+    "es",
+    "pt",
+    "fr",
+    "de",
+    "it",
+    "id",
+    "ja",
+    "ko"
+  ],
+  "install_note": "No installation required — double-click to run",
+  "topics": [
+    "markdown-to-docx",
+    "docx-converter",
+    "markdown-publisher",
+    "offline-docs",
+    "windows-portable"
+  ]
+}
